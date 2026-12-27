@@ -10,6 +10,8 @@ import (
 )
 
 // exporterInitTimeout is the maximum time an exporter is allowed to take to connect to its backend during startup.
+//
+//nolint:unused // emits a false positive
 const exporterInitTimeout = 10 * time.Second
 
 // configDuration parses a duration config value.
